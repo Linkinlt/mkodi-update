@@ -6,4 +6,4 @@ File cập nhật mkodi (chỉ file cài, không có mã nguồn).
 - Windows: mkodi.zip
 - Web (iOS): mkodi-web.zip (giải nén lên máy chủ web)
 
-Bản hiện tại: 9.6.0+251
+Bản hiện tại: 9.6.0+252
